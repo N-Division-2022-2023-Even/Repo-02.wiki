@@ -10,7 +10,8 @@
 |7.|Machine should place the required product.|At the end the object will be placed automatically.|
 
 # 3.2 Function Tree
-![:x](https://drive.google.com/file/d/1Lsta9rSAj9rlTptYDw6fb_ACQ0e6WLF_/view?usp=share_link)
+![:x](https://user-images.githubusercontent.com/130546715/236126081-b8b0e1cc-fbea-4b63-a1d6-c517fc31285d.png)
+
 # 3.3 Function Clustering
 ## Sub-Systems Identified
 |Sl. No.|Sub-System|
@@ -41,9 +42,10 @@
 # 3.4 Morphological Chart
 |Sl. No.|Sub-Functions|Means-1|Means-2|Means-3|Means-4|
 |-------|-------------|-------|-------|-------|-------|
-|1.|Scan Id card|||||
-|2.|Scan Fingerprint|||||
-|3.|Choose the product|||||
-|4.|Choose the quantity|||||
-|5.|Display the product and quantity|||||
-|6.|Release the product |||||
+|1.|**Scan Id card**|IR Sensor|RF ID Sensor|Proximity Sensor||
+|2.|**Scan Fingerprint**|Fingerprint Scanner||||
+|3.|**Choose the product**|3*3 Keypad|4*3 Keypad|4*4 Keypad|3*4 Keypad|
+|4.|**Choose the quantity**|3*3 Keypad|4*3 Keypad|4*4 Keypad|3*4 Keypad|
+|5.|**Display the product and quantity**|16*2 LCD|20*4 LCD|4.5inch TFT|5inch TFT|
+|6.|**Release the product**|Spring|Rotating rack|Push Spring|Twist Rack|
+|7.|**Upload the data to SD Card**|SD card Reader|SD Card Module|||
