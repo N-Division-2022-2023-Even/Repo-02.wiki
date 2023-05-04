@@ -17,7 +17,7 @@
 |-------|----------|
 |1.|The machine should be able to sell stationary products.|
 |2.|The machine should be fully automatic.|
-## Problem Defination[1.1]:
+## Problem Defination[1.1]
 Design a semi-automatic Vending Machine which should be user-friendly and able to deliver stationary products acurately.
 
 # 2.3 Identifying Constraints
@@ -29,7 +29,7 @@ Design a semi-automatic Vending Machine which should be user-friendly and able t
 |4.|The machine will not accept the cash,it will use identity cards to make the bills.|
 |5.|The weight of the machine should be less than 2 kg.|
 |6.|The bill has to renewed every 3 months.|
-## Problem Defination[1.2]:
+## Problem Defination[1.2]
 Design a semi-automatic Vending Machine which should be user-friendly and able to deliver stationary products acurately. The dimensions of the machine must not exceed 2 * 2 * 1 ft. The machine must be able to sell atleast 4 to 5 products. The machine doesn't need to be portable. The machine should not accept cash, it should use identity cards to make the bills. The machine's weight must not exceed 2kgs, and the billing cycle should be of 3 months.
 
 # 2.4 Establishing Functions
@@ -38,5 +38,5 @@ Design a semi-automatic Vending Machine which should be user-friendly and able t
 |1.|Yes, the machine should be able to adverise the products kept in it.|
 |2.|The machine will not accept the cash,it will use identity cards to make the bills.|
 |3.|The transaction details must be stored in a SD Card.|
-## Problem Defination[1.3]:
+## Problem Defination[1.3]
 Design a semi-automatic Vending Machine which should be user-friendly and able to deliver stationary products acurately. The dimensions of the machine must not exceed 2 * 2 * 1 ft. The machine must be able to sell atleast 4 to 5 products. The machine doesn't need to be portable. The machine should not accept cash, it should use identity cards to make the bills. The machine's weight must not exceed 2kgs, and the billing cycle should be of 3 months. The machine should be able to advertise the products that are stored in it. And all the transactions must be stored in a removable SD Card.
