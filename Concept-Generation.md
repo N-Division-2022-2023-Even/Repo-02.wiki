@@ -37,3 +37,13 @@
 |**Spatial**|yes|yes|
 |**Data**|no|yes|
 |**Material**|no|no|
+
+# 3.4 Morphological Chart
+|Sl. No.|Sub-Functions|Means-1|Means-2|Means-3|Means-4|
+|-------|-------------|-------|-------|-------|-------|
+|1.|Scan Id card|||||
+|2.|Scan Fingerprint|||||
+|3.|Choose the product|||||
+|4.|Choose the quantity|||||
+|5.|Display the product and quantity|||||
+|6.|Release the product |||||
