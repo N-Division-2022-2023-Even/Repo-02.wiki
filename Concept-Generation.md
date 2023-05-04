@@ -10,7 +10,7 @@
 |7.|Machine should place the required product.|At the end the object will be placed automatically.|
 
 # 3.2 Function Tree
-
+![:x](https://drive.google.com/file/d/1Lsta9rSAj9rlTptYDw6fb_ACQ0e6WLF_/view?usp=share_link)
 # 3.3 Function Clustering
 ## Sub-Systems Identified
 |Sl. No.|Sub-System|
