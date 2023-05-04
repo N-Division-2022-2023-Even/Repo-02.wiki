@@ -1,0 +1,26 @@
+# 3.1 Establishing Functions
+|Sl. No.|Functions from User Perspective|Functions from Designer perspective|
+|-------|-------------------------------|-----------------------------------|
+|1.|It should sell stationary products.|Machine should sell the products.|
+|2.|Machine should sell 4 to 5 stationary objects.|Machine should sell 4 to 5 products.|
+|3.|Machine should vend more than one object at a time.|Machine should vend more than one objects.|
+|4.|Machine should scan the ID.|Machine will scan the RF ID and will pass the values to the sd card.|
+|5.|Machine should be completly automatic with no human interface.|The machine will compute the amount and generate the bill automatally.|
+|6.|Machine should be advertising the owner.|The display will show all the products avaliable in the machine.|
+|7.|Machine should place the required product.|At the end the object will be placed automatically.|
+
+# 3.2 Function Tree
+
+# 3.3 Function Clustering
+## Sub-Systems Identified
+|Sl. No.|Sub-System|
+|-------|----------|
+|1.|Advertise|
+|2.|Validate & Vend|
+|3.|Billing|
+
+## Interaction b/w Sub-Systems
+|Sub-System 1|Sub-System 2|Sub-System 3|
+|------------|------------|------------|
+|Spatial|||
+||||
