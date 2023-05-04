@@ -22,5 +22,18 @@
 ## Interaction b/w Sub-Systems
 |Sub-System 1|Sub-System 2|Sub-System 3|
 |------------|------------|------------|
-|Spatial|||
-||||
+|**Spatial**|yes|yes|
+|**Data**|yes|no|
+|**Material**|no|no|
+
+|Sub-System 2|Sub-System 1|Sub-System 3|
+|------------|------------|------------|
+|**Spatial**|yes|yes|
+|**Data**|yes|yes|
+|**Material**|no|no|
+
+|Sub-System 3|Sub-System 1|Sub-System 2|
+|------------|------------|------------|
+|**Spatial**|yes|yes|
+|**Data**|no|yes|
+|**Material**|no|no|
